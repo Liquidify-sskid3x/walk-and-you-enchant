@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "hellothere",
+  "version": "1.0.0",
+  "name": "Walk & Enchant",
+  "description": "This is a mod that has been inspired by TapL's version of this + added some stuff you want wanna see!",
+  "authors": ["Liquidify"],
+  "entrypoints": {
+    "main": [
+      "com.example.liquidify.walkenchant.WalkEnchant"
+    ]
+  },
+  "mixins": [
+    "walkenchant.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric": "*",
+    "minecraft": "1.21.11"
+  }
+}

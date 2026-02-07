@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.example.liquidify.walkenchant.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ItemStackMixin",
+    "LivingEntitySpinInvoker"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
